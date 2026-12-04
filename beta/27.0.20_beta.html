@@ -1,0 +1,456 @@
+<p><strong>Posted: </strong>2 December 2026</p><h3 id="h_01KNPK0P63JGFQT6KG30RZEDW7"><strong>Information on Minecraft Preview and Beta:</strong></h3><ul>
+<li data-list-item-id="e95109212858333d470925bdfa118812f">These work-in-progress versions can be unstable and may not be representative of final version quality</li>
+<li data-list-item-id="e6314ff22fe670e3c98629a816818b72e">Minecraft Preview is available on Xbox, PlayStation, Windows, and iOS devices. More information can be found at <a href="https://aka.ms/PreviewFAQ" target="_blank" rel="noopener noreferrer" aria-label="aka.ms/PreviewFAQ (Opens in new window or tab)" data-bi-id="n4a3" data-bi-name="aka.ms/previewfaq">aka.ms/PreviewFAQ</a><span role="presentation" aria-hidden="true"></span>
+</li>
+<li data-list-item-id="e37e10753501b189cbf388129f8ef4572">The beta is available on Android (Google Play). To join or leave the beta, see <a href="https://aka.ms/JoinMCBeta" target="_blank" rel="noopener noreferrer" aria-label="aka.ms/JoinMCBeta (Opens in new window or tab)" data-bi-id="n5a3" data-bi-name="aka.ms/joinmcbeta">aka.ms/JoinMCBeta</a> <span role="presentation" aria-hidden="true"></span>for detailed instructions</li>
+</ul><p>It's time for another Preview and Beta release! For the full list of goodies, browse the changelog below. And as always, we’re keen to get your feedback on these new features at&nbsp;<a href="https://feedback.minecraft.net/" target="_blank" rel="noopener noreferrer" aria-label="feedback.minecraft.net (Opens in new window or tab)">feedback.minecraft.net</a> <span role="presentation" aria-hidden="true"></span>, and you can report any bugs you find at&nbsp;<a href="https://bugs.mojang.com/" target="_blank" rel="noopener noreferrer" aria-label="bugs.mojang.com (Opens in new window or tab)">bugs.mojang.com</a> <span role="presentation" aria-hidden="true"></span>.</p><h1 id="user-content-features-and-bug-fixes">
+<br>Features and Bug Fixes<a aria-labelledby="user-content-features-and-bug-fixes"></a>
+</h1><h2 id="user-content-accessibility">Accessibility<a aria-labelledby="user-content-accessibility"></a>
+</h2><ul>
+<li data-list-item-id="e527699a3f340d3f60e5e9ffbba5b06d3">Text-to-speech now reads pack information and validation results in the Technical Details and Storage Pack Info windows</li>
+<li data-list-item-id="e1193a93510188ce836b214d52fc62d20">Identify Block now shows and reads out the localized name of custom entities, the same way it does for custom blocks</li>
+<li data-list-item-id="e98bd11c8f688c6681d0bcb0457bd0954">Changed the narration on multiple text input fields to be more consistent with other text input fields</li>
+</ul><h2 id="user-content-accessibility-features">Accessibility Features<a aria-labelledby="user-content-accessibility-features"></a>
+</h2><ul><li data-list-item-id="e101f70fc69c10fe54cbc92b640defebb">Player timeline rows now enumerate correctly</li></ul><h2 id="user-content-blocks">Blocks<a aria-labelledby="user-content-blocks"></a>
+</h2><ul>
+<li data-list-item-id="e3ee3bb03b5bd07ae5c93d393b0900afb">Fix crash when using rails in redstone contraptions (<a href="https://bugs.mojang.com/browse/MCPE-243588" target="_blank" rel="noopener noreferrer" aria-label="MCPE-243588 (Opens in new window or tab)">MCPE-243588</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="eed4b3b3d387e4ed7b23c946c93506d65">Brittle Ice now starts cracking when the player stands on top while the gamerule "mob_griefing" is disabled</li>
+<li data-list-item-id="e192d55d84e00cd5dc7acf120e4aa66c1">Vine block can now be placed on the underside of a block</li>
+<li data-list-item-id="e31777a02be59daaaab1feaead3f636b5">Vine block now spread to the face nearest to where the player is looking when placed</li>
+<li data-list-item-id="e713230c5f46839111fd6859ba17db05b">Players can now put Vine block on more than one side of the same block (<a href="https://bugs.mojang.com/browse/MCPE-140143" target="_blank" rel="noopener noreferrer" aria-label="MCPE-140143 (Opens in new window or tab)">MCPE-140143</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e52c266b6541b4b4afb08a56a2f7095ac">Vine blocks changing states now sends neighbor updates<ul>
+<li data-list-item-id="ecc978b0a32467dc542cad8f6c75bc723">Observers can see Vine blocks grow and faces disappearing</li>
+<li data-list-item-id="eece671b490ae70a2b9baed1bb3047f16">Vine blocks without support from above will now die</li>
+</ul>
+</li>
+</ul><h2 id="user-content-gameplay">Gameplay<a aria-labelledby="user-content-gameplay"></a>
+</h2><ul>
+<li data-list-item-id="e8a734f46c6851650cfc60ceea3f027a3">Fixed custom items tagged as hoes or axes not playing the expected use sound or swing animation when tilling soil or stripping logs</li>
+<li data-list-item-id="e71aa927b2db941a3eb31dfe27b2fd63f">Attack and interaction range is now measured to the closest point of a mob's hitbox instead of its feet<ul>
+<li data-list-item-id="eb63f4c55de89e6e1c8f64e7973a2cb77">Fixed attacks and interactions sometimes failing on large mobs, such as Ghasts, when the player is above them</li>
+<li data-list-item-id="ed9675a3ae80ada539522ff58ad58c799">Applies to worlds using a base game version of 1.27.0 or later</li>
+</ul>
+</li>
+<li data-list-item-id="edef032d14cf37d9244b127fe73effa9e">In Survival food items with <code>can_always_eat</code> set to <code>false</code> can no longer be used at full hunger when they also have <code>minecraft:use_modifiers</code> (<a href="https://bugs.mojang.com/browse/MCPE-188410" target="_blank" rel="noopener noreferrer" aria-label="MCPE-188410 (Opens in new window or tab)">MCPE-188410</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="ec35207d4962ee2f1fe1c2d667f8d7d9c">Ice Balls no longer damage a perched Ender Dragon<br>-Fixed an issue that could cause players to appear dismounted after player load</li>
+<li data-list-item-id="e60f6d51c96348c28112ef7d56a5bdf69">Fixed Droppers sometimes failing to dispense items when their Redstone connection also powers other Redstone devices (<a href="https://bugs.mojang.com/browse/MCPE-169220" target="_blank" rel="noopener noreferrer" aria-label="MCPE-169220 (Opens in new window or tab)">MCPE-169220</a> <span role="presentation" aria-hidden="true"></span>)</li>
+</ul><h2 id="user-content-graphical">Graphical<a aria-labelledby="user-content-graphical"></a>
+</h2><ul>
+<li data-list-item-id="e90db2db8998c9f586b2728bb7a062d07">Fixed an issue where water in some structures was invisible after placement</li>
+<li data-list-item-id="e0678f0f5219df7d7ed88ea94956343de">Fixed rails appearing faded or missing on translucent blocks</li>
+<li data-list-item-id="e67af02a1809ee6ef2364b87a5fd48410">The spyglass overlay now remains visible while zoomed in with ray tracing enabled</li>
+<li data-list-item-id="e09c4e84eb481ecf6724fadffe1b3a1b7">Reduced overly intense reflections on closed Pocket Music Boxes from the "Music on the Move" Add-On (<a href="https://bugs.mojang.com/browse/MCPE-244086" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244086 (Opens in new window or tab)">MCPE-244086</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="eebea706256b3378b86a5aac03b295e04">Filled Maps now play the off-hand equip animation when swapping between different maps (<a href="https://bugs.mojang.com/browse/MCPE-244560" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244560 (Opens in new window or tab)">MCPE-244560</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e985d31b3315b768d59382a41dbccc185">Eliminates blurriness while Bloom and TAAU upscaling are enabled in Vibrant Visuals</li>
+<li data-list-item-id="e0d1ab4e6e2176fb358a97318d494f041">Improved the definition of full screen effects in first-person view while TAAU is enabled in Vibrant Visuals</li>
+<li data-list-item-id="ed0e0a80f4a808977abe1666508d96058">Fixed a small graphical issue with handheld item rendering where using animation could be played for the wrong hand while switching items</li>
+<li data-list-item-id="e0a16a76bbfa98050dcfef7a3d2ba4726">Fixed held emissive blocks turning into non-emissive blocks when walking near an emissive block in the world in Vibrant Visuals</li>
+</ul><h2 id="user-content-input">Input<a aria-labelledby="user-content-input"></a>
+</h2><ul>
+<li data-list-item-id="e5cf4091d0dc447c84242f66bed1e8f28">New presses of the Use button are no longer blocked by a previous action's input delay when using items or interacting with entities, while item cooldowns and inventory-opening restrictions remain unchanged</li>
+<li data-list-item-id="e04bbd2790baca445bf60a54f75424ae3">Fixed an issue where a delayed Crossbow charge-completion notification could cause the next Use input to be ignored</li>
+<li data-list-item-id="e0ee9f86762926ee03139eb041108c806">Fixed an issue where held touch buttons could remain pressed after lifting a finger while the controls were hidden</li>
+<li data-list-item-id="ef1c79b383ba0e6017c56d4536cad6900">Pressing any key other than Shift, Ctrl, Alt or Caps Lock in menus now switches the input hints to keyboard</li>
+</ul><h2 id="user-content-items">Items<a aria-labelledby="user-content-items"></a>
+</h2><ul>
+<li data-list-item-id="e766f89a6842839ab36eda8df2893ece7">Swapping items with the offhand no longer restores an outdated hotbar selection</li>
+<li data-list-item-id="edadeee27f0754ace156d680f926e3c9a">Picking up dropped items while swapping with the offhand no longer leaves hotbar slots out of sync</li>
+<li data-list-item-id="e1c6e311673c7b863e6c9d5c967f77e36">Ice Balls can now be brewed with a Water Bottle to make a Mundane Potion</li>
+<li data-list-item-id="eaa351d345fee10bc76ffc302bf06f0ae">Swapping items of the same type with different names, enchantments, or components now plays the equip animation in either hand</li>
+</ul><h2 id="user-content-realms">Realms<a aria-labelledby="user-content-realms"></a>
+</h2><ul>
+<li data-list-item-id="e07449d56e149e726920339670a3866cc">Fixed an issue where available add-ons were listed in a random order in Realm world settings</li>
+<li data-list-item-id="e4cfdafea58c4311fcc33735ec566ea04">Fixed an issue where an unused Realms subscription could be offered again for setup after it was already used to create a Realm, causing the setup to fail</li>
+<li data-list-item-id="e0be47a589b0c9f8e2281c50bcef2bac0">Fixed formatting of Realms terms of service on purchase route</li>
+<li data-list-item-id="e4c6c91858207d6aae884e8ca449d656b">Changing text and narration on slots screen accordion when the world has no active packs</li>
+<li data-list-item-id="e1248af3c47764d8e49d8dca2e8a948ad">Updated saving server configurations flow</li>
+<li data-list-item-id="ea94ee9168360dfac74fd41a4c07dc72f">The upload speed for Realms worlds on Playstation consoles has been improved (<a href="https://bugs.mojang.com/browse/MCPE-244057" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244057 (Opens in new window or tab)">MCPE-244057</a> <span role="presentation" aria-hidden="true"></span>)</li>
+</ul><h2 id="user-content-sound">Sound<a aria-labelledby="user-content-sound"></a>
+</h2><ul>
+<li data-list-item-id="eed1d382f09f12ab5b6503b8935dbb134">Correct sound now plays when the Toolsmith is working (<a href="https://bugs.mojang.com/browse/MCPE-244134" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244134 (Opens in new window or tab)">MCPE-244134</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="ed22de83ee9fb09f82c0421cf9ee12047">Lowered the breaking sounds for Ice, Packed ice, Blue ice and Frosted ice</li>
+</ul><h2 id="user-content-stability-and-performance">Stability and Performance<a aria-labelledby="user-content-stability-and-performance"></a>
+</h2><ul>
+<li data-list-item-id="e0f0d4ae4040168e662c5d769cbaf0bd3">Fixed an intermittent crash when opening the crafting screen</li>
+<li data-list-item-id="e17d58e5e354a3837970a5ac8febd74cb">Fixed a crash when exporting structures containing empty subchunks as 3D models (<a href="https://bugs.mojang.com/browse/MCPE-241193" target="_blank" rel="noopener noreferrer" aria-label="MCPE-241193 (Opens in new window or tab)">MCPE-241193</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e3989a5167809303a2d0ca62b1330b167">Fixed a crash that could occur with Vibrant Visuals enabled when many entities are visible at once</li>
+<li data-list-item-id="e6031345164af8faa2f27d53c58c50915">Improved game startup time by avoiding redundant localization copies without retaining oversized localization arenas</li>
+</ul><h2 id="user-content-user-interface">User Interface<a aria-labelledby="user-content-user-interface"></a>
+</h2><ul>
+<li data-list-item-id="ed01e796e20a351f94c07548b918c6ad1">Minecart with Command Block menus now retain previously entered commands and display command output when available (<a href="https://bugs.mojang.com/browse/MCPE-170463" target="_blank" rel="noopener noreferrer" aria-label="MCPE-170463 (Opens in new window or tab)">MCPE-170463</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="eb604b37c5f95393a6432a8069492d966">Fixed an issue where the closed Friends drawer could be clicked outside the screen safe area (<a href="https://bugs.mojang.com/browse/MCPE-191349" target="_blank" rel="noopener noreferrer" aria-label="MCPE-191349 (Opens in new window or tab)">MCPE-191349</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="eadd6aa7a2917164ed266c557dc1d89ea">Pressing and dragging on a slider's bar now moves the slider handle with the pointer instead of only updating when the mouse button is released (<a href="https://bugs.mojang.com/browse/MCPE-229321" target="_blank" rel="noopener noreferrer" aria-label="MCPE-229321 (Opens in new window or tab)">MCPE-229321</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e9a0d3576ccc7269643dd53e0b1987eb8">Fix for cursor starting at last known position in text field when using gamepad to focus</li>
+<li data-list-item-id="e4102170970977e6bf17c2122335bdee0">Failed Marketplace downloads now return to a retryable state after the error dialog is dismissed instead of continuing with invalid content data</li>
+<li data-list-item-id="e70515f6be44cceff03b8c145e5578e98">Fixed Add-Ons not being applied when activated from a Marketplace product detail page</li>
+<li data-list-item-id="ec8cdf1bdeed0719d4a417a30e89fd30e">Fixed an issue where mouse clicks along the top edge of some Ore UI buttons were ignored (<a href="https://bugs.mojang.com/browse/MCPE-223293" target="_blank" rel="noopener noreferrer" aria-label="MCPE-223293 (Opens in new window or tab)">MCPE-223293</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="ee85af07b2caadf415d5834d23a58a148">Fixed Redstone-related tooltips for several items (<a href="https://bugs.mojang.com/browse/MCPE-243149" target="_blank" rel="noopener noreferrer" aria-label="MCPE-243149 (Opens in new window or tab)">MCPE-243149</a> <span role="presentation" aria-hidden="true"></span>) (<a href="https://bugs.mojang.com/browse/MCPE-242731" target="_blank" rel="noopener noreferrer" aria-label="MCPE-242731 (Opens in new window or tab)">MCPE-242731</a> <span role="presentation" aria-hidden="true"></span>) (<a href="https://bugs.mojang.com/browse/MCPE-242566" target="_blank" rel="noopener noreferrer" aria-label="MCPE-242566 (Opens in new window or tab)">MCPE-242566</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="efdfc23d6a9bb2f30ec6691914881a087">Fixed the Gift button disappearing after purchasing a Marketplace item</li>
+<li data-list-item-id="e513f10e534c27bc0538c4bec1907302f">Fixed some GIF animations appearing partially frozen in Ore UI</li>
+<li data-list-item-id="ecbb53ddbb2d2fec28263b5ffd4539f32">Fixed an issue on Android where buttons and icons in menus could become transparent after signing in to a Microsoft account</li>
+<li data-list-item-id="e78d8cadfa2e7982794fa7dc0e2fe7c0d">Cooldown overlays in the hotbar and off-hand slot now appear only for item-use cooldowns, not attack cooldowns</li>
+<li data-list-item-id="e4e7783231c2d73434bb3d33f9668cdc5">Fixed tile selection borders being clipped on the Marketplace Pass page when the <code>mc-mpp-ore-ui</code> treatment is enabled</li>
+<li data-list-item-id="e1668f55b6e48ac987f77469f7a0373fc">Recipe book tabs now get hidden if last recipe in a given category is locked using cheat commands</li>
+<li data-list-item-id="e815d55acb5c321dc8016129b1f61b363">Clarified which image to use when adjusting Vibrant Visuals brightness (<a href="https://bugs.mojang.com/browse/MCPE-243025" target="_blank" rel="noopener noreferrer" aria-label="MCPE-243025 (Opens in new window or tab)">MCPE-243025</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="ebd15c25bc877ab2c31def98f6a3a5c37">Off-hand Fishing Rod textures now update correctly when the main-hand Fishing Rod is removed while a line is cast (<a href="https://bugs.mojang.com/browse/MCPE-244487" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244487 (Opens in new window or tab)">MCPE-244487</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e048f8bf2049a8648f602505f940a260f">Off-hand item icons now start their pickup animation only when the stack count increases (<a href="https://bugs.mojang.com/browse/MCPE-244426" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244426 (Opens in new window or tab)">MCPE-244426</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e6f480dacd5be32f0533693c547d377c8">Arrows can now be moved into the off-hand slot using quick move or Shift-click (<a href="https://bugs.mojang.com/browse/MCPE-244468" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244468 (Opens in new window or tab)">MCPE-244468</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="eb55aec02e6afe71c7da5eebee4cd0c8f">The displayed item name now refreshes when the main-hand item type changes, including when swapping with the off hand (<a href="https://bugs.mojang.com/browse/MCPE-244556" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244556 (Opens in new window or tab)">MCPE-244556</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e713e19128fe9d30fa89f3ee943a1c4f2">Double-clicking to collect matching items now includes the off-hand slot in the inventory (<a href="https://bugs.mojang.com/browse/MCPE-244555" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244555 (Opens in new window or tab)">MCPE-244555</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e4bd2e1434a69bd01424f7401acb41be2">Fixes scroll bar overlapping button images on resource/behavior pack tabs</li>
+<li data-list-item-id="e75bdd7427b10ae3acfac640edfd10fb1">Changing Languages now properly updates the bundle text to the new language</li>
+<li data-list-item-id="ec3fd29907f126d4cc3e1f16fedabd7bf">Added player permissions icons for in-game settings screen (<a href="https://bugs.mojang.com/browse/MCPE-239484" target="_blank" rel="noopener noreferrer" aria-label="MCPE-239484 (Opens in new window or tab)">MCPE-239484</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e8b54c688ca72755f3d5e6f5ad6433dc0">Fixed an issue where offline sign-in could fail with error code "Podzol" when attempting to link accounts (<a href="https://bugs.mojang.com/browse/MCPE-244224" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244224 (Opens in new window or tab)">MCPE-244224</a> <span role="presentation" aria-hidden="true"></span>)</li>
+</ul><h1 id="user-content-technical-updates">Technical Updates<a aria-labelledby="user-content-technical-updates"></a>
+</h1><h2 id="user-content-ai-goals">AI Goals<a aria-labelledby="user-content-ai-goals"></a>
+</h2><ul><li data-list-item-id="eb0e12f6c4ab6b1c660a301e0d37fc6cd">Added <code>turn_speed_vertical</code> and <code>turn_speed_horizontal</code> to <code>minecraft:behavior.look_at_target</code>, <code>minecraft:behavior.look_at_player</code>, <code>minecraft:behavior.look_at_entity</code>, <code>minecraft:behavior.look_at_trading_player</code>, <code>minecraft:behavior.random_look_around</code> and <code>minecraft:behavior.random_look_around_and_sit</code>
+</li></ul><h3 id="user-content-minecraft%3Abehavior.summon_entity">minecraft:behavior.summon_entity<a aria-labelledby="user-content-minecraft%3Abehavior.summon_entity"></a>
+</h3><ul>
+<li data-list-item-id="ed27d1f9d3de3c95aacc24a4647aeb85f">Added <code>sphere</code> as a value for the <code>shape</code> field of a summon step, which spreads summoned entities over the surface of a sphere</li>
+<li data-list-item-id="e43ecad71a6031b98700fe4a9d282cec6">Added the <code>shape_y_offset</code>, <code>random_offset</code>, <code>randomize_rotation</code> and <code>snap_to_ground_reach</code> fields to summon steps to control where entities are summoned<ul><li data-list-item-id="ee111707d7ea72efa2b4273fcac4a5e03">
+<code>snap_to_ground_reach</code> is required when a summon step uses <code>shape_y_offset</code> or the <code>sphere</code> shape</li></ul>
+</li>
+<li data-list-item-id="e5c74de4b42168d073ff7ba8b646c26f2">Added the <code>on_step_start</code> field to summon steps to trigger an event on the summoner when a step starts summoning</li>
+<li data-list-item-id="e25d9ab0b1eb97fe2850df7104a725ebd">Added the <code>spawn_particle</code> field to summon steps to emit a particle at each summoned entity</li>
+<li data-list-item-id="ecc25d6ff5e4742ae9adbdebdb3e14466">Added the <code>require_target_to_start</code> and <code>require_target_to_continue</code> fields to control whether summoning can start or continue without a target<ul><li data-list-item-id="e99c482da40a54bf289b5ce4c80b40d1b">Without a target, shapes extend in the direction the summoner faces and the <code>min_activation_range</code> and <code>max_activation_range</code> fields are ignored</li></ul>
+</li>
+<li data-list-item-id="ed9a8d86b098af064847d7e291bc666c1">Added the <code>look_at_target</code> field to control whether the goal controls where the summoner looks</li>
+<li data-list-item-id="ece8c7b46faea4e2b5be5b0b5e79ed4c1">Added the <code>facing</code> field to summon steps to make summoned entities face toward or away from the summoner or the target, straight up or straight down<ul>
+<li data-list-item-id="e7fcc99ff39141490a116665223f7811d">Summoned entities with a <code>minecraft:projectile</code> component are launched in that direction</li>
+<li data-list-item-id="e99520295787c7afe7d0ba6b72c7d9279">
+<code>toward_target</code> and <code>away_from_target</code> require <code>require_target_to_start</code> and <code>require_target_to_continue</code> to be true</li>
+</ul>
+</li>
+<li data-list-item-id="ee3c730bdf4daa4d350ea9dde4604e07e">From format version 1.27.0, consecutive summon steps without a <code>base_delay</code> summon on the same tick<ul><li data-list-item-id="edaf28d5d73196117e8ca6e701e2a2b5c">Earlier format versions keep the one-tick gap between steps</li></ul>
+</li>
+<li data-list-item-id="e379ff7c31a6bccddd4a0e2acb29449af">From format version 1.27.0, the <code>weight</code> field of a summon choice defaults to 1 and must be a whole number from 1 to 10000000<ul>
+<li data-list-item-id="eeba35812f448400b19ab165d2ae0bdac">The weights of all summon choices must add up to at most 2147483647</li>
+<li data-list-item-id="ece9307b6fb1af122d70bbfa4900cc48b">Earlier format versions multiply their weights by 100 and round them, so fractional weights keep their relative odds instead of being truncated</li>
+</ul>
+</li>
+</ul><h2 id="user-content-api">API<a aria-labelledby="user-content-api"></a>
+</h2><ul>
+<li data-list-item-id="e067a7bf01b27b7907cc572c375167874">
+<code>onPlayerInteract</code> and <code>beforeOnPlayerPlace</code> will only be called from block-permutations that are defined to do so (<a href="https://bugs.mojang.com/browse/MCPE-225746" target="_blank" rel="noopener noreferrer" aria-label="MCPE-225746 (Opens in new window or tab)">MCPE-225746</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e0a0d42a69511bf1304443923b9f07470">Released <code>@minecraft/server</code> version 2.13.0</li>
+<li data-list-item-id="e085f1f5a0694456925deaf302504b743">Added <code>@minecraft/server</code> version 2.14.0-beta</li>
+<li data-list-item-id="e5ed98b37d5925f8a29f826fff932d3c4">Script modules declaring <code>script_eval</code> now require explicit host approval before execution; Bedrock Dedicated Server hosts can grant approval by setting <code>"allow_eval": true</code> in <code>config/&lt;script-module-uuid&gt;/permissions.json</code>, or in <code>config/default/permissions.json</code> for modules without their own configuration; eval is denied by default, and <code>allowed_modules: ["*"]</code> alone does not grant eval permission</li>
+<li data-list-item-id="e50ed0956757c2fedc3bd45d44dcfd83b">Released <code>BlockEntityStorageComponent</code>, <code>BlockEntityStorageInfo</code>, and <code>ItemBlockEntityStorageComponent</code> in <code>@minecraft/server</code> version <code>2.13.0</code> to stable</li>
+<li data-list-item-id="e359510f9c5889eaf5f47ef92318159d1">Updated the Editor status bar and Script API to support customization, with per-item popup menus for display options and a status bar options menu for changing item visibility and order</li>
+</ul><h3 id="user-content-%40minecraft%2Fserver">@minecraft/server<a aria-labelledby="user-content-%40minecraft%2Fserver"></a>
+</h3><ul><li data-list-item-id="e39593835e2b3224c4f8af42ed593b420">Released <code>world.afterEvents.portalActivate</code>, <code>PortalActivateAfterEventSignal</code>, and <code>PortalActivateAfterEvent</code> with its <code>player</code>, <code>dimension</code>, and <code>location</code> properties in version 2.13.0, while <code>portalType</code> and <code>PortalType</code> remain in beta</li></ul><h3 id="user-content-ddui">DDUI<a aria-labelledby="user-content-ddui"></a>
+</h3><ul><li data-list-item-id="e4d656fe542838fdd6750003b60da7087">Released <code>CustomFormOptions</code> with <code>topCloseButtonVisibility</code> property to version 2.5.0 of <code>@minecraft/server-ui</code>
+</li></ul><h3 id="user-content-entity">Entity<a aria-labelledby="user-content-entity"></a>
+</h3><ul>
+<li data-list-item-id="e02d0d484f6d0521cc2d3ca40a714ca4b">Added <code>Entity.getItemInHandSlot</code> to scripts version <code>2.13.0</code> to retrieve a copy of the item in a hand slot, returning <code>undefined</code> when the slot is empty</li>
+<li data-list-item-id="e2623959173e8c2a75081ce58c3a9d7f8">Added <code>Entity.setItemInHandSlot</code> to scripts version <code>2.13.0</code> to replace the item in a hand slot, or clear the slot when the item is omitted or <code>undefined</code>
+</li>
+<li data-list-item-id="e8d9e9f0fc345959304dfaaa42971427e">Added <code>Entity.isHoldingItem</code> to scripts version <code>2.13.0</code> to check whether an item in either hand matches a supplied predicate, checking non-empty hands in mainhand then offhand order and stopping at the first match</li>
+</ul><h3 id="user-content-handslot">HandSlot<a aria-labelledby="user-content-handslot"></a>
+</h3><ul><li data-list-item-id="e91d4e8eeb8e8d3deae717b4712b6075d">Added the <code>HandSlot</code> enum with <code>Mainhand</code> and <code>Offhand</code> values to scripts version <code>2.13.0</code>
+</li></ul><h3 id="user-content-item-events">Item Events<a aria-labelledby="user-content-item-events"></a>
+</h3><ul>
+<li data-list-item-id="eeec19af29219e415f1d13272e323a233">Added beta property <code>handSlot</code> to <code>ItemUseBeforeEvent</code>, <code>ItemUseAfterEvent</code>, <code>ItemStartUseAfterEvent</code> and <code>ItemCompleteUseAfterEvent</code> to identify the hand used</li>
+<li data-list-item-id="e40099b104f7c6221eab05a297dc06256">Added optional beta property <code>handSlot</code> to <code>ItemReleaseUseAfterEvent</code> and <code>ItemStopUseAfterEvent</code>, which is <code>undefined</code> when no item was being used</li>
+<li data-list-item-id="e944c02a1c2e262af5ba1c16fecef9ecd">Added beta property <code>handSlot</code> to <code>ItemComponentUseEvent</code> and <code>ItemComponentUseOnEvent</code> to identify the hand that triggered the custom component event</li>
+</ul><h3 id="user-content-loot-tables">Loot Tables<a aria-labelledby="user-content-loot-tables"></a>
+</h3><ul><li data-list-item-id="e5e8656bba308c2139d99aea57519c2f4">The <code>carry_over_block_entity_data</code> loot function, including its <code>dynamic_properties</code> and <code>entity_storage</code> options, no longer requires the Upcoming Creator Features experiment</li></ul><h3 id="user-content-molangvariablemap">MolangVariableMap<a aria-labelledby="user-content-molangvariablemap"></a>
+</h3><ul><li data-list-item-id="ed0d488179dc52937bfd2a33667ad168a">Fixed variable names with a <code>v.</code> prefix or uppercase letters being rejected or ignored by Molang</li></ul><h3 id="user-content-player-interaction-events">Player Interaction Events<a aria-labelledby="user-content-player-interaction-events"></a>
+</h3><ul>
+<li data-list-item-id="eaee2df0e13c333096bd023f012f7ce1d">Added beta property <code>handSlot</code> to <code>PlayerInteractWithBlockBeforeEvent</code>, <code>PlayerInteractWithBlockAfterEvent</code>, <code>PlayerInteractWithEntityBeforeEvent</code> and <code>PlayerInteractWithEntityAfterEvent</code> to identify the hand used</li>
+<li data-list-item-id="e9dea16255a2774a4654487728d849da0">Added beta property <code>handSlot</code> to <code>PlayerPlaceBlockBeforeEvent</code> and <code>PlayerPlaceBlockAfterEvent</code> to identify the hand used to place the block</li>
+<li data-list-item-id="e393d14ac9176d5e503e1926181b05d25">Added beta property <code>handSlot</code> to <code>BlockComponentPlayerInteractEvent</code> to identify the hand used to interact with the block</li>
+<li data-list-item-id="eebafb4da68e253702b679f59f36f9095">Added beta property <code>handSlot</code> to <code>BlockComponentPlayerPlaceBeforeEvent</code> to identify the hand used to place the block</li>
+</ul><h3 id="user-content-playerdimensionchangeafterevent">PlayerDimensionChangeAfterEvent<a aria-labelledby="user-content-playerdimensionchangeafterevent"></a>
+</h3><ul><li data-list-item-id="effe5a90eab272aac3425ee5d7bdf19db">Moved the <code>source</code> property from beta to <code>2.13.0</code>
+</li></ul><h3 id="user-content-playerdimensionchangesource">PlayerDimensionChangeSource<a aria-labelledby="user-content-playerdimensionchangesource"></a>
+</h3><ul><li data-list-item-id="ef53912a8a82110eff71fdb85b2ce8e79">Moved the <code>PlayerDimensionChangeSource</code> enum and its values <code>Portal</code>, <code>TeleportCommand</code>, <code>PlayerRespawn</code>, and <code>Unknown</code> from beta to <code>2.13.0</code>
+</li></ul><h3 id="user-content-playerswingstartafterevent">PlayerSwingStartAfterEvent<a aria-labelledby="user-content-playerswingstartafterevent"></a>
+</h3><ul>
+<li data-list-item-id="e7d733dc7b71ec77be356991c71646835">
+<code>heldItemStack</code> now reports the item in the swinging hand, and the <code>heldItemOption</code> filter in <code>PlayerSwingEventOptions</code> now checks the swinging hand</li>
+<li data-list-item-id="e40fc0ff04c3c56b3bbc1a265f82e7d07">Added beta property <code>handSlot</code> to identify the hand used to swing</li>
+</ul><h3 id="user-content-server-ui">Server-ui<a aria-labelledby="user-content-server-ui"></a>
+</h3><ul><li data-list-item-id="e0a9f3fef4c3d710e10e5681306079ecb">Released version 2.5.0 and added 2.6.0 beta of <code>@minecraft/server-ui</code>
+</li></ul><h2 id="user-content-block-components">Block Components<a aria-labelledby="user-content-block-components"></a>
+</h2><ul>
+<li data-list-item-id="e93387f7cfda5a2417af183811a625647">Fixed block culling rules with <code>cull_against_full_and_opaque</code> set to <code>false</code> still hiding faces next to full opaque blocks (<a href="https://bugs.mojang.com/browse/MCPE-240757" target="_blank" rel="noopener noreferrer" aria-label="MCPE-240757 (Opens in new window or tab)">MCPE-240757</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="eb439ce73e20d2e85ed07339a08532a39">The <code>entity_storage</code> field of <code>minecraft:block_entity</code> no longer requires the Upcoming Creator Features experiment</li>
+</ul><h2 id="h_01M8VR5CA6580H2159NDE2Z6F0">Blocks<a aria-labelledby="user-content-blocks"></a>
+</h2><ul><li data-list-item-id="e241f57aa055f0aedbd0d4bed099c6d84">Fixed issue where an Unknown Block would trigger an assert</li></ul><h2 id="user-content-commands">Commands<a aria-labelledby="user-content-commands"></a>
+</h2><ul><li data-list-item-id="efc7e8d351a122d0300982c1848d8344f">Fixed a syntax error when a message or string argument starts with an even number of periods followed by a number</li></ul><h2 id="user-content-editor">Editor<a aria-labelledby="user-content-editor"></a>
+</h2><ul>
+<li data-list-item-id="e9bffd42eb220f58f807a4890cbf6c2f6">Three-point select functions better in void worlds and sparse skies</li>
+<li data-list-item-id="e89adc8ac2577ca639079bc15042f732c">An in-progress/non-finalized three-point selection is colored a darker orange to indicate incompleteness</li>
+<li data-list-item-id="e4aed7ecb86f4794c1573e9c53660d0df">The mouse cursor preview is not rendered while three-point select is active</li>
+<li data-list-item-id="e7a15f923a60aa779d4863e8727765989">Fixed an issue where CTRL+D / Clear would not work sometimes after creating selections</li>
+<li data-list-item-id="e9901187f53c8d4c5bb88cbc657fc4f58">Fixed an issue where the Position &amp; Size vector labels in the selection tool were not in-sync with the selection volume in the world</li>
+<li data-list-item-id="e02389892ece290b99c049947b13c3161">Fixed a bug where players could not change personal game mode, use <code>/gamemode</code>, or update game mode abilities when switching game modes in a Test World</li>
+<li data-list-item-id="e8fc59d9cd8b9db4c2ae0f1e5984483a6">Fixed a bug where player dynamic properties set during an Editor extension's shutdown or <code>IDisposable</code> teardown were not saved</li>
+<li data-list-item-id="edeee0e25b43b87abb4439eaaceca0d59">Changed some Primitives Tool log strings to be localized</li>
+<li data-list-item-id="e8c920f71e3685c1c470846ab8aa431ba">Fixed a bug where the Locator Bar remained visible in Tool Mode during multiplayer sessions</li>
+<li data-list-item-id="ea430e5860382211da9c54ccb6fad8770">Fixed a bug where the Navigation tool's Delete Stored Location confirmation pop-up had a wide gap between the message and the buttons</li>
+<li data-list-item-id="ea2226e75eca730b0afd3be5a565ab6ca">Fixed issue where where Vibrant Visuals settings rendered as raw number and text fields instead of their intended controls: number timeline, color timeline, slider, color, vector3</li>
+<li data-list-item-id="e2f17c7e33cefae219e5d2e5d7ad0a496">Fixed a bug that caused the Guide Planes Y position slider to stop moving after a few keyboard steps</li>
+<li data-list-item-id="e7c34f20a89ebf707358afc4838063204">Fixed tooltip description text for "Drawing Distance Scaling" toggle in Annotation Management panel</li>
+<li data-list-item-id="e1b1b1eb06de8800bde3bf963959161e7">Fixed a bug that caused a player to get stuck in Layout Editor when switching dimensions</li>
+<li data-list-item-id="e36f6e86925f7361749c58696325b5e18">Fixed arrow-key navigation on the Editor landing page</li>
+<li data-list-item-id="ecd7586d90bdfcc00a972f0964bbda0ec">Fixed a bug that caused clicking Mirror Z-axis checkbox to change the state of Mirror X-axis</li>
+<li data-list-item-id="e7dac5cd301927731b75f52929ceb9d17">Fixed issue that was causing Annotation to render while in Layout Editor mode</li>
+<li data-list-item-id="ecab6b399386767cad73eaba60ac707a8">Layouts baked into the editor world for a World Export or Test World are now always removed from it afterwards, even when the bake or the export fails</li>
+<li data-list-item-id="e6201ff6b34054a2c40b809e1a6b55089">World Export and Test World now include Layouts from every dimension, not just the Overworld, and load each Layout instance in full</li>
+<li data-list-item-id="ecf9302eb8f4c3edaddd9193e4d6eb6d1">Fixed rotated or offset Layout structures not being fully removed from the editor world after a World Export or Test World</li>
+<li data-list-item-id="e761aa9f4dd23624e6f1d6bfedcf85033">A World Export or Test World no longer hangs when an area cannot be loaded or the export fails</li>
+<li data-list-item-id="ef5c5ba80aca683ed18103dadddec0bcf">Layouts left baked in the editor world by an interrupted World Export or Test World are now removed automatically the next time the world is opened</li>
+<li data-list-item-id="edc06943c25142ea0f18ec2f1578f9897">World Export and Test World now show their progress, and Test World reports why it failed instead of failing silently</li>
+<li data-list-item-id="e676413a2caefd484b877b1c064c061cd">World Export and Test World are faster in worlds with many Layout instances</li>
+<li data-list-item-id="e7f1729a06bec6c0154b582a043f82d1e">Added a Bake Layouts toggle, off by default, to Test World and to World Export (except Project Backup). Layouts are only baked into the exported or test world when it is on</li>
+<li data-list-item-id="ed833bba7de45c40d810d90c64701a106">A World Export or Test World now completes, with a warning, when some Layouts cannot be removed from the editor world afterwards. They are removed the next time the world is opened or exported</li>
+<li data-list-item-id="e447b2d483e2c993aa6885f40305cb5bd">World Export and Test World now show their progress in a dialog that blocks the editor until they finish, and wait for Bake All or the removal of Layouts left by an interrupted export instead of exporting the world while it is changing</li>
+<li data-list-item-id="e830ec5574ed49be0aa692940b2efded1">World Export and Test World can now be cancelled from their progress dialog. Layouts already baked are still removed from the world, and Test World does not open the test world</li>
+<li data-list-item-id="ec4ce85e81cf98cf1c96ea4a48b13d3f4">Removing Layouts left baked by an interrupted World Export or Test World when the world opens now shows its progress in a dialog that blocks the editor until it finishes</li>
+<li data-list-item-id="e8bc248b27d92e44b89b47bfb2ef5e589">The World Export and Test World progress dialogs now show the current step, how many Layouts it has baked or removed, and an estimate of the time remaining</li>
+<li data-list-item-id="e3eef79f5d58954da17b4674bdc8dbaea">The Bake All Layouts dialog, and the dialog shown while Layouts left by an interrupted export are removed, now show how many Layouts have been baked or removed and an estimate of the time remaining</li>
+<li data-list-item-id="e5f2e0b5682cd2f852229a8d119561fe6">Added the white outline to the Comment Entity speech-bubble model</li>
+<li data-list-item-id="e425f00650b1f88a2c9a42f7d99922b71">Added the Comment Entity's delayed twirl and bob animation, including while the Editor simulation is paused</li>
+<li data-list-item-id="ee9f28341e4bf19759fe3febcbe4d3acf">Centered the Comment Entity editor gizmo on the speech-bubble model bounds</li>
+<li data-list-item-id="e92fb3925eb6b28983201a43f540089f2">Added support for two action-menu display modes in the Block Table</li>
+</ul><h2 id="user-content-entity-components">Entity Components<a aria-labelledby="user-content-entity-components"></a>
+</h2><ul>
+<li data-list-item-id="e45fdace03710cc063ceb75b32f769d9e">Added the following fields to the <code>minecraft:projectile</code> component for format versions 1.26.70 and newer<ul>
+<li data-list-item-id="e349ba6ec154a926e9971e3684718e4f7">
+<code>lifetime</code>: The minimum and maximum time in seconds the projectile exists before it expires, picked at random when the projectile spawns<ul><li data-list-item-id="e80e9f3106f904fb7cde661386275ce3b">Defaults to no lifetime, so the projectile never expires</li></ul>
+</li>
+<li data-list-item-id="e2a6b96a4e6279c0b765a3f024cb40e56">
+<code>on_expire</code>: Subcomponents that run at the projectile's position when <code>lifetime</code> elapses, before the projectile is removed<ul>
+<li data-list-item-id="e6ce4ad5258bcd05de5de5fd2262e0408">Supports the <code>spawn_aoe_cloud</code> and <code>spawn_chance</code> subcomponents</li>
+<li data-list-item-id="e45ec8e381f8a54487a6493de519081f6">Requires <code>lifetime</code>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li data-list-item-id="e4dcbd4860a8b45848ca0a0d6d1ebbc95">Added a new <code>minecraft:on_collision</code> entity component, available to entity definitions using the <code>beta</code> format version, which runs an entity event when another entity's collision box touches or overlaps the entity's collision box<ul>
+<li data-list-item-id="e7628e0414a0c78e2aeaf43c0cb45a5e5">Requires <code>minecraft:is_collidable</code>
+</li>
+<li data-list-item-id="ed5e0569fb2398b9188eb7b56cb0d74c3">Detects mobs, players and falling blocks, and, when the entity has <code>minecraft:is_stackable</code>, other entities that also have it, like boats and minecarts</li>
+<li data-list-item-id="e34d3f43364c98851fb0de560f186888e">
+<code>triggers</code>: A list of at least one entry, checked in order so that only the first entry checked that tick whose filters pass runs its event for each colliding entity<ul>
+<li data-list-item-id="e76b963245888b4158a0269f17f7163fc">
+<code>event</code>: The entity event to run</li>
+<li data-list-item-id="ea121eecad36e851487b455a888e4aa51">
+<code>filters</code>: Optional filters that must pass, where <code>self</code> is the entity and <code>other</code> is the colliding entity</li>
+<li data-list-item-id="efee921ac0167dd1178693cd0e6a3a464">
+<code>target</code>: The entity to run the event on, either <code>self</code> or <code>other</code> (the colliding entity), defaulting to <code>self</code>
+</li>
+<li data-list-item-id="e9ac9f175e52bc4e591e746dc4cf15d5b">
+<code>collides_with</code>: What the entity must collide with for the entry to react<ul><li data-list-item-id="e6abffab75c897750e06f69213b4bfb34">
+<code>entity</code>: Reacts to another entity's collision box touching or overlapping the entity's collision box, regardless of which entity moved</li></ul>
+</li>
+<li data-list-item-id="eed02d3aa4429d48ff2f530d408a80f10">
+<code>trigger_mode</code>: When the entry is checked, defaulting to <code>once_per_contact</code><ul>
+<li data-list-item-id="e2ac7e98a3ee20b5e1d981402ebcb3d9a">
+<code>once_per_contact</code>: Checks the entry only on the first tick of a contact</li>
+<li data-list-item-id="e8cd5869d3e9860c4817f189f7057086a">
+<code>continuous</code>: Checks the entry every tick while the contact lasts</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li data-list-item-id="ebd5b4a268e6d6aa5bd357db7376294c2">Added the minecraft:immovable component, which makes the entity unable to move through navigation, water, knock-back or fishing rods</li>
+<li data-list-item-id="ecb0349334ff88a4ce5cde463a0cf5d25">Added a new <code>minecraft:deals_no_collision_damage</code> entity component, available to entity definitions using the <code>beta</code> format version, which stops entities that collide into the entity from taking collision damage<ul>
+<li data-list-item-id="e97d3225c26a0983477e6fbe41161c9d6">Requires <code>minecraft:is_collidable</code>
+</li>
+<li data-list-item-id="e707469ff75fe5d7774e98e71a3b9513d">Currently only prevents <code>fly_into_wall</code> damage</li>
+<li data-list-item-id="ea7c11b16f8351bf2f95f754cd733b8a4">The colliding entity takes no collision damage for the rest of that tick</li>
+<li data-list-item-id="ed77640c36ef4aad1d5fde7f2f6290c97">
+<code>filters</code>: Optional filters that must pass for a colliding entity to take no collision damage, where <code>self</code> is the entity and <code>other</code> is the colliding entity<ul><li data-list-item-id="e74d7ed443f24472cfc70024a230809dd">When omitted, no colliding entity takes collision damage</li></ul>
+</li>
+</ul>
+</li>
+</ul><h3 id="user-content-minecraft%3Arideable">minecraft:rideable<a aria-labelledby="user-content-minecraft%3Arideable"></a>
+</h3><ul><li data-list-item-id="e5ad617b2bd0c247bf6c149879fa8c192">Fixed <code>rotate_rider_by</code> and <code>lock_rider_rotation</code> on <code>seats</code> being ignored for entities with a <code>format_version</code> of 1.26.60 or newer<ul><li data-list-item-id="e7cfbd7a596479e09b46b0b3419a2c9fc">Setting either field enables it for the seat, even when it is set to its default value, matching older format versions</li></ul>
+</li></ul><h2 id="user-content-entity-event-responses">Entity Event Responses<a aria-labelledby="user-content-entity-event-responses"></a>
+</h2><ul><li data-list-item-id="e82ed52e167d9be20fa6802616b36e834">Added the <code>spawn_group</code> entity event response, which spawns a spawn group a random horizontal distance away from the target entity<ul>
+<li data-list-item-id="e07c3b5b32242c933b19a59ecfc6fe9df">
+<code>spawn_group</code>, the spawn group to spawn, from <code>definitions/spawn_groups</code>
+</li>
+<li data-list-item-id="e60a5c83b219163c92c13b5478a71ff38">
+<code>spawn_offset</code>, the range of horizontal distances in blocks to spawn the group at</li>
+<li data-list-item-id="eb3af161677a4d63cb5e5915da3f315e6">
+<code>sound</code>, an optional sound to play where the group spawns</li>
+<li data-list-item-id="ee0427669a240ebfb1477ec79b9b0ce42">
+<code>set_home_to_source_ground</code>, whether to set the home of spawned mobs with a <code>minecraft:home</code> component to the ground below the target entity</li>
+<li data-list-item-id="ee62124166db3bc3867ff26ca579f8922">
+<code>target</code>, the entity to spawn the group around</li>
+<li data-list-item-id="eb0364897579a22a7b724795b7e41a0fe">This response is still under development and will be released to creators in an upcoming release</li>
+</ul>
+</li></ul><h2 id="user-content-entity-filters">Entity Filters<a aria-labelledby="user-content-entity-filters"></a>
+</h2><ul><li data-list-item-id="e4d52df67f988aeb378fdaa13ddf32404">Added the <code>is_owned_by_self</code> entity filter that tests whether the subject entity is owned by the calling entity</li></ul><h2 id="h_01M8VR5CA6JTQSZK6GRA5G62S7">Gameplay<a aria-labelledby="user-content-gameplay"></a>
+</h2><ul><li data-list-item-id="e7779bcef9c7e4024b5fa7efcf52b8bcb">Rain sounds and fog now resume correctly when rejoining a world while it is raining</li></ul><h2 id="h_01M8VR5CA64Q9ZJ4H7VWQNNT2N">Graphical<a aria-labelledby="user-content-graphical"></a>
+</h2><ul><li data-list-item-id="e63ee11bb1704f304d2ee3d67768c3213">Updated Vibrant Visuals autoexposure settings to improve visibility in low light environments</li></ul><h3 id="user-content-particles">Particles<a aria-labelledby="user-content-particles"></a>
+</h3><ul>
+<li data-list-item-id="ef69d76e5caa30d24c0d40916466efc05">Particle curves in format version <code>1.27.0</code> validate their type and control-node counts when loading: <code>linear</code> accepts 1-100 nodes, <code>bezier</code> exactly 4, and <code>catmull_rom</code> 4-100</li>
+<li data-list-item-id="e0ec329b94c6cc9af326de8d999daabfa">Particle curve names must not be empty</li>
+<li data-list-item-id="e028ce29d20041fd5c866a02b7f5f4bb7">Bezier chain nodes require <code>value</code> or both <code>left_value</code> and <code>right_value</code>, and <code>slope</code> or both <code>left_slope</code> and <code>right_slope</code>
+</li>
+<li data-list-item-id="e10a3b7c4184768158f37fd82d97b6885">Bezier chains use an array at <code>particle_effect.curves.&lt;name&gt;.nodes</code>, for example <code>[{"time": "0.5", "node": {"value": 1, "slope": 0}}]</code>, with string times using the historical numeric-prefix conversion to finite floats in nondecreasing order</li>
+<li data-list-item-id="ebf9090838e872608e48f0a824a710e6c">Fixed a bug in <code>minecraft:particle_lifetime_events</code> so events due in the same update now consistently fire in ascending numeric <code>timeline</code> order, including for older format versions, while preserving event array order at each timestamp</li>
+</ul><h2 id="user-content-minecraft-debugger">Minecraft Debugger<a aria-labelledby="user-content-minecraft-debugger"></a>
+</h2><ul><li data-list-item-id="ee98db35546b06d06a9248e3c79e1e397">Added support for using the server Entity System profiler through Minecraft Debugger</li></ul><h2 id="user-content-molang">Molang<a aria-labelledby="user-content-molang"></a>
+</h2><ul>
+<li data-list-item-id="ee0ec0672b8f9e8f17f2f09dca132458c">Hand slot queries now also accept <code>'slot.weapon.mainhand'</code> and <code>'slot.weapon.offhand'</code> as slot names<ul><li data-list-item-id="e286585c599d485120b3b158d17eb9569">Applies to <code>query.get_equipped_item_name</code>, <code>query.is_item_equipped</code>, <code>query.item_is_charged</code>, <code>query.item_remaining_use_duration</code>, and <code>query.equipped_item_is_attachable</code>
+</li></ul>
+</li>
+<li data-list-item-id="e91d8e0896179d07b5c671ed144f9576a">Equipment slot queries now also accept <code>'main_hand'</code> and <code>'off_hand'</code> as slot names<ul>
+<li data-list-item-id="eb369d59df0b759cc9eacb84ad27195b2">Applies to <code>query.is_cooldown_category</code>, <code>query.cooldown_time</code>, <code>query.cooldown_time_remaining</code>, <code>query.equipped_item_any_tag</code>, and <code>query.equipped_item_all_tags</code>
+</li>
+<li data-list-item-id="efd9721d7fdb4645162f75d977d1ffcb9">
+<code>query.cooldown_time_remaining('main_hand')</code> and <code>query.cooldown_time_remaining('off_hand')</code> now read the item in that hand instead of looking up a cooldown category with that name</li>
+</ul>
+</li>
+<li data-list-item-id="eb60f4f2b790304ccd9a25e18b234953c">
+<code>query.is_item_name_any</code>, <code>query.equipped_item_any_tag</code> and <code>query.equipped_item_all_tags</code> now return 0 without a content error when their slot name is an empty string</li>
+<li data-list-item-id="e8b10f7071b5d8bcac1c8c4a6954869bd">
+<code>query.is_cooldown_category</code>, <code>query.cooldown_time</code>, <code>query.cooldown_time_remaining</code>, <code>query.is_item_name_any</code>, and <code>query.equipped_item_is_attachable</code> no longer log a content error when evaluated without an entity</li>
+</ul><h2 id="user-content-character-creator">Character Creator<a aria-labelledby="user-content-character-creator"></a>
+</h2><ul><li data-list-item-id="e60e3ffc97969315f4a7dbba14c7f9899">Fixed crash when equipping a custom skin on Amazon devices</li></ul><h2 id="h_01M8VR5CA6KH4JM92212QTRMJT">Stability and Performance<a aria-labelledby="user-content-stability-and-performance"></a>
+</h2><ul><li data-list-item-id="e3217672357cec7c0f1e98bfc2d198729">Performance improvements for memory allocation on iOS</li></ul><h1 id="user-content-experimental-technical-updates">Experimental Technical Updates<a aria-labelledby="user-content-experimental-technical-updates"></a>
+</h1><h2 id="h_01M8VR5CA6WD3BRTZ6DG8W1VHR">API<a aria-labelledby="user-content-api"></a>
+</h2><p>Adds <code>includeNamespaces</code> and <code>excludeNamespaces</code> to <code>ItemFilter</code>. Items with a namespace in <code>includeNamespaces</code> will pass the filter, while items with a namespace in <code>excludeNamespaces</code> will be rejected. <code>excludeNamespaces</code> takes priority over <code>includeNamespaces</code></p><ul>
+<li data-list-item-id="e3067118225986f688b42ec1fb7acc5db">Added <code>showSearchBox</code> property to <code>DiagnosticsTableViewOptions</code> inside <code>debug-utilities</code> module</li>
+<li data-list-item-id="e08d18e6bd7a652fe00b4ae84fb7b0cd0">Fixed a bug where each live diagnostics tab could only contain a single view (chart or table).</li>
+<li data-list-item-id="ef19eecd9c32c0886fc25d1b40c879124">Fixed a bug where live diagnostics tab data someones wouldn't update correctly.</li>
+<li data-list-item-id="e820d0277550d9285d0258290161ab2b1">Fixed incorrect tooltip overflow message for shulker box items when modifying contents through <code>ItemInventoryComponent.container</code> (<a href="https://bugs.mojang.com/browse/MCPE-244268" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244268 (Opens in new window or tab)">MCPE-244268</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="ed8e8c0e15d3ef767a57d1d1767caf02d">Added a new API into the <code>@minecraft/debug-utilities</code> module for interacting with the profiler<ul>
+<li data-list-item-id="eb95cb0d349cdd6ddc5873f3f1ab225fe">Added new class <code>ProfilerManager</code> and <code>profilerManager</code> instance.</li>
+<li data-list-item-id="ef18f2bc209dc97496857935b1ddaa08b">This new class includes methods for starting, stopping and checking if a profile is active, alongside methods for adding custom profiler scopes and messages.</li>
+<li data-list-item-id="e85ceefe5107617259cf4f1ade5dbcd45">Added <code>ProfilerError</code> class and <code>ProfilerErrorReason</code> enum for error handling with profiler API interactions.</li>
+</ul>
+</li>
+<li data-list-item-id="e097c47bcc336387d68dd3ac184c94b35">Added <code>PortalType</code> enum and <code>PortalActivateAfterEvent.portalType</code> property to <code>@minecraft/server</code> in <code>beta</code>
+</li>
+<li data-list-item-id="ed30c023d40971fd1e523871cb15f7318">
+<code>world.afterEvents.portalActivate</code> now also fires when a player activates an End portal by inserting the final Eye of Ender or when the Ender Dragon dies and spawns the End exit portal, reporting the portal's center as its location</li>
+<li data-list-item-id="e6127222448db3a121309a129b38f55a8">Adds <code>includeNamespaces</code> and <code>excludeNamespaces</code> to <code>SoundDefinitionFilter</code>. If a Sound Definition has a namespace listed in <code>includeNamespaces</code>, it will be accepted by the filter. If a Sound Definition has a namespace listed in <code>excludeNamespaces</code>, it will be excluded by the filter. <code>excludeNamespaces</code> takes priority over <code>includeNamespaces</code>
+</li>
+<li data-list-item-id="e526f695c1e37ea8823c77653fed265d4">Adds <code>includeNamespaces</code> and <code>excludeNamespaces</code> to the beta version of <code>EntityEventOptions</code> filter. If an entity has a namespace listed by <code>includeNamespaces</code>, the event will trigger. If an entity has a namespace listed by <code>excludeNamespaces</code>, the event will not trigger. <code>excludeNamespaces</code> takes priority over <code>includeNamespaces</code>
+</li>
+<li data-list-item-id="e5d8c87952e0a3a6b56207af018915415">Adds <code>includeNamespaces</code> and <code>excludeNamespaces</code> to <code>BlockEventOptions</code>. If <code>includeNamespaces</code> is set, this event will only fire if the namespace of the impacted block is listed. If <code>excludeNamespaces</code> is set, this event will not fire if the namespace of the impacted block is listed. <code>excludeNamespaces</code> takes priority over <code>includeNamespaces</code>
+</li>
+<li data-list-item-id="e8e4d6fc99fc4e61ed6d5ea54d0454341">Added beta method <code>Entity.getHitboxes()</code> to read an entity's hit-detection boxes</li>
+<li data-list-item-id="e2a2174c9ca34cef99d098556f4268c56">Added the beta <code>world.afterEvents.chunkLoad</code> and <code>world.afterEvents.chunkUnload</code> events for server chunk scripting availability transitions</li>
+<li data-list-item-id="e97d68928d059ebb81aeaf631dd5ea4ee">Added the <code>speedModifier</code> property to the beta <code>minecraft:climbable</code> script API component, which returns the factor by which the default climbing speed is adjusted</li>
+<li data-list-item-id="eba4a930ad36be8fd0507e4a43d026420">Added beta Script API access to the <code>minecraft:flammable</code> block component through <code>BlockFlammableComponent</code>. This API allows access to the 4 properties in <code>minecraft:flammable</code>: "catchChanceModifier", "destoryChanceModifier", "lavaFlammable", and "infiniteBurning".</li>
+</ul><h3 id="h_01M8VR5CA6YDQ8483NRN34JZ4A">Loot Tables<a aria-labelledby="user-content-loot-tables"></a>
+</h3><ul>
+<li data-list-item-id="e450586170525610a15a93121a80d126c">Added the <code>alternatives</code> loot pool entry type, which uses the first entry in its <code>children</code> array whose conditions pass, requiring the Upcoming Creator Features experiment and a <code>format_version</code> of <code>1.27.0</code> or higher<ul>
+<li data-list-item-id="ed2ac7a81d7bd0beec3210d8cc475618e">The <code>alternatives</code> entry's own <code>conditions</code> are checked before any of its <code>children</code>
+</li>
+<li data-list-item-id="ed5752f795c1bb37bc0d6e9104ded62c2">The chosen child takes part in the pool's weighted selection using its own <code>weight</code> and <code>quality</code>, and applies its own <code>functions</code> and <code>pools</code>
+</li>
+<li data-list-item-id="e937ff98318a8b764d27f3a251964c3c6">Children can be any entry type, including nested <code>alternatives</code> entries</li>
+<li data-list-item-id="e77ce8e7ff8345aac4c4921aa2d06bf83">
+<code>weight</code>, <code>quality</code>, <code>functions</code>, and <code>pools</code> set directly on an <code>alternatives</code> entry are ignored and report a content log warning</li>
+<li data-list-item-id="ea5e16ebd677f416a6acf71b1a82ef47f">A content log warning is reported when a child without <code>conditions</code> prevents the children after it from ever being picked</li>
+</ul>
+</li>
+<li data-list-item-id="e6471bd351021f8a0a6710ed2aa8219dc">Loot pool entry <code>type</code> values can now use the optional <code>minecraft:</code> namespace, such as <code>minecraft:item</code>, with the Upcoming Creator Features experiment and a <code>format_version</code> of <code>1.27.0</code> or higher</li>
+</ul><h4 id="user-content-example">Example<a aria-labelledby="user-content-example"></a>
+</h4><p>The following loot table drops a diamond when the mob was killed by a player or their pet, and otherwise drops a stick:</p><div><pre class="language-auto">{
+  "format_version": "1.27.0",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:diamond",
+              "conditions": [ { "condition": "killed_by_player_or_pets" } ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:stick"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+</pre></div><h3 id="user-content-lootalternativesentry">LootAlternativesEntry<a aria-labelledby="user-content-lootalternativesentry"></a>
+</h3><ul><li data-list-item-id="eb1327c341cb8b996ca8a2cdb02259f64">Added beta class <code>LootAlternativesEntry</code> to <code>@minecraft/server</code> to read <code>alternatives</code> loot pool entries, which are available with the Upcoming Creator Features experiment<ul>
+<li data-list-item-id="e1c16aef29391b9aa69b755ac97503350">Added read-only property <code>children</code> that returns the child entries in the order they are evaluated</li>
+<li data-list-item-id="ec5eccfecc2368bd86164a24b88c7f7c3">Added read-only property <code>conditions</code> that returns the conditions checked before the children are evaluated</li>
+<li data-list-item-id="e402eabff1a9a2fddea9bf66344a1dac6">
+<code>LootPool.entries</code> includes <code>alternatives</code> entries in beta, and omits them in stable versions</li>
+</ul>
+</li></ul><h3 id="user-content-sounds">Sounds<a aria-labelledby="user-content-sounds"></a>
+</h3><ul><li data-list-item-id="e3584f55908ac69064d2647df3e49cfdb">In <code>beta</code>, <code>Dimension.playSound</code> can now use the broadcast option when passing in an entity as a location</li></ul><h2 id="h_01M8VR5CA680RJQDSZ84JMTJB4">Blocks<a aria-labelledby="user-content-blocks"></a>
+</h2><ul>
+<li data-list-item-id="eb99c87b748619e38df39003947f052b3">Added an optional <code>speed_modifier</code> field to the experimental <code>minecraft:climbable</code> block component. This modifier will be removed in an upcoming preview</li>
+<li data-list-item-id="ebc7ce217119ce8350fe22daf5eb6ff61">A <code>minecraft:collision_box</code> component using a voxel shape ID now falls back to the default shape if the shape is completely out of collision bounds (16x24x16). The default voxel shape for collision is a full unit cube.</li>
+<li data-list-item-id="e7280588d92ef452722ea1ffadbe52d4d">Applying transformations through the <code>minecraft:transformation</code> component will no longer cause the <code>minecraft:collision_box</code> component to go out of bounds.<ul>
+<li data-list-item-id="e62aec6f88f3223af939f84bc2a585fc0">If the applied transformation causes a collision box to partially go out of bounds, it will clamp the shape to the allowed collision bounds with a warning.</li>
+<li data-list-item-id="ef3d52979f86f2dd2bd8d9cc3df5390ca">If the applied transformation causes a collision box to completely go out of bounds, it will fall back to the default shape</li>
+</ul>
+</li>
+<li data-list-item-id="e950bf29ad3c5c70aee0899ae424c00a2">Added the experimental <code>minecraft:flammable</code> block component, which defines a new field "infinite_burning" that allows fires on top of the block to burn indefinitely. Upcoming Creator Features experiment to be turned on</li>
+</ul><h3 id="user-content-voxel-shapes">Voxel Shapes<a aria-labelledby="user-content-voxel-shapes"></a>
+</h3><ul>
+<li data-list-item-id="e0cf64cd0ad012d7a2aa8a7430b27b64c">Vanilla blocks now get their support from support voxel shapes when the Voxel Shapes experiment is enabled<ul>
+<li data-list-item-id="edefcc862bb37708f70bf43a4c3d664d2">Walls give Center support on their connected sides</li>
+<li data-list-item-id="e7e76e08cdf9b4e5f5914357ca2ab23be">Hanging signs and anvils give Center support on their top face</li>
+<li data-list-item-id="e8b439a0e4cb4a2b9842f650a59d0fe49">Cauldrons, enchanting tables, farmland, dirt paths, stonecutters, and end portal frames give Center support on their sides, and end portal frames with an eye also give it on their top face</li>
+<li data-list-item-id="e350063fc8f991503897f4dbede38603f">Structure blocks give support on every face</li>
+</ul>
+</li>
+<li data-list-item-id="e47702a63136a6ac3f7f1ed376e7e61d5">More vanilla blocks get their support from support voxel shapes when the Voxel Shapes experiment is enabled, including hoppers, glass panes, and corner stairs<ul>
+<li data-list-item-id="e1a200292a94298befd3bc292b38aa2a1">Inner corner stairs give support on both of their full sides</li>
+<li data-list-item-id="e96ab8fb92424f8910284556132e386f6">Outer corner stairs no longer give support on their back face, since they only cover part of it</li>
+<li data-list-item-id="e7a9e361c9de10eeca39dbf2e890a78ca">Border blocks and the new walls give Center support on their connected sides, like other walls</li>
+</ul>
+</li>
+<li data-list-item-id="e8b8bc374577f7cd49818f2327e66a2a0">More vanilla blocks get their support from support voxel shapes when the Voxel Shapes experiment is enabled, including concrete and wool slabs and stairs, calcite blocks, snow bricks, packed ice bricks, red shrubs, and shelf mushrooms<ul>
+<li data-list-item-id="e878e2591f690cdf78e093a6588ba53f6">Inner corner stairs give support on both of their full sides</li>
+<li data-list-item-id="e98bad244812d1bc20942af0b0b115ffc">Outer corner stairs no longer give support on their back face, since they only cover part of it</li>
+</ul>
+</li>
+</ul><h2 id="h_01M8VR5CA6N5MPYJRB2VA1R349">Gameplay<a aria-labelledby="user-content-gameplay"></a>
+</h2><ul><li data-list-item-id="e8b76655fbfc02d341391e3f7a1811f41">With Offhand Parity enabled, Shields now lower when Use is released even when the other hand holds a charged Crossbow</li></ul><h2 id="user-content-graphics">Graphics<a aria-labelledby="user-content-graphics"></a>
+</h2><ul>
+<li data-list-item-id="e563dc13e8b521eb7c46cc75c02edf3f5">With Offhand Parity enabled, charged offhand Crossbows no longer hide main-hand items</li>
+<li data-list-item-id="e4b7b7ea03d12e8bd31230050e1bf9c74">Fixed emissive blocks in hand not glowing on medium block light quality settings</li>
+</ul><h2 id="user-content-off-hand-parity">Off-hand Parity<a aria-labelledby="user-content-off-hand-parity"></a>
+</h2><ul>
+<li data-list-item-id="eb9a9188c0d70f116f17df75d28ad508c">Main-hand Spears no longer inherit the off-hand Spear's charging rotation in first-person or third-person view with the Off-hand Parity experiment enabled</li>
+<li data-list-item-id="e3346d652bf2ef0137452a7f3ff9dca5c">Off-hand Tridents now use mirrored Riptide poses in first- and third-person views with the Off-hand Parity experiment enabled</li>
+<li data-list-item-id="e3d3b13f7a6804f5c3dc2395af4f7b375">Off-hand Spyglasses now align with the corresponding eye in third-person view with the Off-hand Parity experiment enabled</li>
+<li data-list-item-id="e2a4e26cc741a177c8d52aaef5d0de943">Fire Aspect and other on-hit enchantment effects now work with Spears held in the off-hand (<a href="https://bugs.mojang.com/browse/MCPE-244409" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244409 (Opens in new window or tab)">MCPE-244409</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e49985142eda4db26c782c20d1be32272">Spears held in the off-hand no longer move when attacking with the main hand in third-person view</li>
+<li data-list-item-id="efc92b54ee521b8929c6d56f4fe6172a6">Off-hand attachable items now receive first-person breathing bob when view bobbing and the Off-hand Parity experiment are enabled</li>
+<li data-list-item-id="e55d9f6c2fde5ee8d740d09475ff2045f">Pointed Dripstone, Sulfur Spikes, and Icicles held in the off-hand now mirror their main-hand positioning in third-person view (<a href="https://bugs.mojang.com/browse/MCPE-244432" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244432 (Opens in new window or tab)">MCPE-244432</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e440697156490c964183fdf0aee551994">Locked off-hand items now display their item-lock indicator in the hotbar when the <code>showtags</code> gamerule and the Off-hand Parity experiment are enabled</li>
+<li data-list-item-id="e953299ce1e9e299297530f1013621f23">The off-hand hotbar slot now has rounded corners, matching Java Edition (<a href="https://bugs.mojang.com/browse/MCPE-244406" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244406 (Opens in new window or tab)">MCPE-244406</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e3ee5942e7343cfc3f8de73de7949816b">Filling a Glass Bottle from the off-hand in Creative Mode now produces only one Water Bottle (<a href="https://bugs.mojang.com/browse/MCPE-244441" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244441 (Opens in new window or tab)">MCPE-244441</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e7ab63da39319541ce671d79f6eb11eeb">Respawn Anchors now prioritize charging from the offhand if they can, before being used when fully charged</li>
+<li data-list-item-id="e4ff36d91e9caea3f19a49800cbdeaabe">Off-hand Spears now turn in the viewing direction while held or charged in third-person view with the Off-hand Parity experiment enabled</li>
+<li data-list-item-id="e0443d8ce9d8da3de5160469ab3b8ac9b">The off-hand hotbar slot background now matches the opacity of the main hotbar with the Off-hand Parity experiment enabled</li>
+<li data-list-item-id="e1fd9e9436077cc471ef15c32fb5c9c4e">Off-hand Spears keep their third-person holding pose while the main-hand Spear jabs</li>
+<li data-list-item-id="ecb9873c4bdcc58217527c28cc05c3f6f">Goat Horns now face the correct direction when blown in the off-hand in third-person view (<a href="https://bugs.mojang.com/browse/MCPE-244504" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244504 (Opens in new window or tab)">MCPE-244504</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e068c7bc75cfbbd3ef89585e665347b10">Heavy Cores held in the off-hand now match their main-hand size in third-person view (<a href="https://bugs.mojang.com/browse/MCPE-244503" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244503 (Opens in new window or tab)">MCPE-244503</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e1b2e9a1761995572d2dfd3beb0611b34">Candles held in the off-hand can now be placed on Cakes when the player cannot eat the Cake (<a href="https://bugs.mojang.com/browse/MCPE-244562" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244562 (Opens in new window or tab)">MCPE-244562</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e480f31607544c51f29cbd443e6ab1854">Increased the gap between the off-hand slot and hotbar to match Java Edition (<a href="https://bugs.mojang.com/browse/MCPE-244577" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244577 (Opens in new window or tab)">MCPE-244577</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e91bc8a6448f2001be64b0b458eea5ab8">Spears held in the off-hand now mirror the main-hand arm animation during swimming and crawling in third-person view (<a href="https://bugs.mojang.com/browse/MCPE-244520" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244520 (Opens in new window or tab)">MCPE-244520</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e226023e315abd7dfa43e5ed89e02eaea">Fixed a crash when entering Crosshair mode in Editor while holding an item in the off-hand slot (<a href="https://bugs.mojang.com/browse/MCPE-244571" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244571 (Opens in new window or tab)">MCPE-244571</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e2659e4eeb8303d663eb6e0a4f8b09240">Bows and Crossbows now show their charging animations in the hotbar and off-hand slot while being used (<a href="https://bugs.mojang.com/browse/MCPE-244169" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244169 (Opens in new window or tab)">MCPE-244169</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="ee3bb3411db4dbaa6244f9be6ab98e361">Arms now sway naturally while holding a charged Crossbow in third-person view (<a href="https://bugs.mojang.com/browse/MCPE-244416" target="_blank" rel="noopener noreferrer" aria-label="MCPE-244416 (Opens in new window or tab)">MCPE-244416</a> <span role="presentation" aria-hidden="true"></span>)</li>
+<li data-list-item-id="e623dc3c0d491fde89420984d0ebfcec2">Available with the Off-hand Parity experiment enabled</li>
+<li data-list-item-id="eb7bb90c59978dcbd565fdaea0fb0e634">HUD interaction prompts now show actions available with the item in your off-hand when the item in your main hand has no interaction available</li>
+</ul><h2 id="user-content-pack-settings">Pack Settings<a aria-labelledby="user-content-pack-settings"></a>
+</h2><ul><li data-list-item-id="ec3c489f745e1853acfebe5e5b81c0f35">Fixed issue where when creating a world, pack settings that were set on some packs would not be saved during the world's creation</li></ul>
